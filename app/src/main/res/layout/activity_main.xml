@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F4F6FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Single Table, 3000+ Columns"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#172554"
+        android:gravity="center"
+        android:padding="6dp"/>
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Starting..."
+        android:textColor="#15803D"
+        android:textSize="13sp"
+        android:padding="8dp"
+        android:background="#DCFCE7"/>
+
+    <TextView
+        android:id="@+id/txtStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Records: 0"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#1D4ED8"
+        android:padding="6dp"/>
+
+    <!-- ID | Name | Age -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="ID"
+            android:inputType="number"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/edtName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:hint="Name"
+            android:inputType="textPersonName"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/edtAge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Age"
+            android:inputType="number"
+            android:singleLine="true"/>
+    </LinearLayout>
+
+    <!-- Add | Update | Delete -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Update"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Delete"
+            android:textSize="12sp"
+            android:backgroundTint="#DC2626"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnShowTableColumns"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Show All Columns"
+            android:textSize="12sp"
+            android:backgroundTint="#0F766E"/>
+
+        <Button
+            android:id="@+id/btnShowColumns"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Show Row Data (ID)"
+            android:textSize="12sp"
+            android:backgroundTint="#0F766E"/>
+    </LinearLayout>
+
+    <!-- New column -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add a new column to the same table"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#111827"
+        android:paddingTop="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtColumnName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Column name"
+            android:inputType="text"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/edtColumnValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Value for all rows (optional)"
+            android:inputType="text"
+            android:singleLine="true"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddColumn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Column"
+        android:textSize="12sp"
+        android:backgroundTint="#7C3AED"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check / download table data"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#111827"
+        android:paddingTop="10dp"/>
+
+    <EditText
+        android:id="@+id/edtTableName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Table name"
+        android:text="survey"
+        android:inputType="text"
+        android:singleLine="true"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPreview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Check"
+            android:textSize="12sp"
+            android:backgroundTint="#0F766E"/>
+
+        <Button
+            android:id="@+id/btnExportJson"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Download JSON"
+            android:textSize="12sp"
+            android:backgroundTint="#B45309"/>
+
+        <Button
+            android:id="@+id/btnExportExcel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Download Excel"
+            android:textSize="12sp"
+            android:backgroundTint="#15803D"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saved records (tap one to load it)"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#111827"
+        android:paddingTop="10dp"
+        android:paddingBottom="4dp"/>
+
+    <ListView
+        android:id="@+id/listRespondents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:divider="#E2E8F0"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>
